@@ -112,9 +112,9 @@ Film: *Hoichi the Earless*, excerpt from *Kwaidan* (Dir. Masaki Kobayashi)
 Culture of Art, Folktakes, and Performance
 {{< tdclose >}}{{< tdopen >}}
 
-Visit to the Boston [MFA](http://www.mfa.org/) and discussion on the representation of Japan at the MFA.
+Visit to the Boston {{% resource_link "ba315be4-0e85-48a7-a761-c798320881a2" "MFA" %}} and discussion on the representation of Japan at the MFA.
 
-Please pay special attention to "[Echoes of Heian-Kyo: Court Culture and the Floating World](http://www.mfa.org/exhibitions/echoes-heian-kyo)," some of which depicts the world of the Tale of Genji.
+Please pay special attention to "{{% resource_link "63097283-5a62-44f4-969c-0d5b236ddd78" "Echoes of Heian-Kyo: Court Culture and the Floating World" %}}," some of which depicts the world of the Tale of Genji.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 6
@@ -167,7 +167,7 @@ Essay 2 due
 {{< tdclose >}}{{< tdopen >}}
 Hiroshima: Did the Bomb End the War? (continued)
 {{< tdclose >}}{{< tdopen >}}
-Film: [Grave of the Fireflies](http://www.imdb.com/title/tt0095327/) (Dir. IsaoTakahata, Studio Ghibli)
+Film: {{% resource_link "2a3e8a19-869e-4c2e-974d-4b57223e6f86" "Grave of the Fireflies" %}} (Dir. IsaoTakahata, Studio Ghibli)
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 16–18
 {{< tdclose >}}{{< tdopen >}}
